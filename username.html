@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Create Your Username!</title> 
+
+        <meta charset="UFT-8">
+        <meta name="author" content="Hyacinth">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+        <body class="lvl-bg">
+            <nav>
+                <div class="nav1">
+                    <div class="nav-btn"><a href="index.html">◀ BACK</a></div>
+                </div>
+                <button id="next-lvl-btn" class="next-btn" style="display: none;">NEXT LEVEL ▶</button>
+            </nav>
+
+            <div class="game-wrapper">
+
+                <h5 class="msg1">*Make a username so that we can rank and display who was the fastest player to finish our game!</h5>
+
+
+                <form name="player-form" action="lvl1.html" onsubmit="return validateForm()"> 
+
+                    <div class="center-square">
+                        <div class="pm-badge">
+                            <h3>✦ CREATE USERNAME ✦</h3>
+                        </div>
+                        <input type="text" name="username" id="username" required>
+
+
+                        <button type="submit" class="enter-btn" onclick="saveUsername()">ENTER</button>
+                    </div>
+
+                </form>
+
+            </div>
+
+            <script src="username.js"></script>
+
+        </body>
+</html> 
